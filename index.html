@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rambak Sejahtera – Rambak Kulit Sapi Premium</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Rambak Sejahtera</a>
+  <ul class="nav-links">
+    <li><a href="#produk">Produk</a></li>
+    <li><a href="#tentang">Tentang</a></li>
+    <li><a href="#ulasan">Ulasan</a></li>
+    <li><a href="#pesan">Pesan</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-cart" onclick="showToast('Keranjang dibuka!')" id="cartBtn">Keranjang (0)</button>
+    <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="hero-label">Produk Premium</div>
+      <h1>Rambak Kulit Sapi<br><em>Asli Khas Jawa</em></h1>
+      <p class="hero-desc">
+        Dibuat dari kulit sapi pilihan, diproses secara tradisional turun-temurun. Renyah, gurih, dan tanpa bahan pengawet — camilan autentik untuk momen spesial.
+      </p>
+      <div class="hero-cta">
+        <a href="#produk" class="btn-primary">Lihat Produk</a>
+        <a href="#pesan" class="btn-outline">Pesan Sekarang</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num">15+</div>
+          <div class="stat-label">Tahun Berpengalaman</div>
+        </div>
+        <div>
+          <div class="stat-num">5rb+</div>
+          <div class="stat-label">Pelanggan Puas</div>
+        </div>
+        <div>
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Bahan Alami</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-plate">
+        <div class="plate-ring"></div>
+        <div class="plate-inner">
+          <div class="rambak-emoji">🍖</div>
+          <div class="plate-tagline">Gurih. Renyah. Otentik.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee">
+    <span>Rambak Original</span>
+    <span class="dot">✦</span>
+    <span>Rambak Pedas</span>
+    <span class="dot">✦</span>
+    <span>Rambak Balado</span>
+    <span class="dot">✦</span>
+    <span>Tanpa Pengawet</span>
+    <span class="dot">✦</span>
+    <span>Halal Certified</span>
+    <span class="dot">✦</span>
+    <span>Pengiriman ke Seluruh Indonesia</span>
+    <span class="dot">✦</span>
+    <span>Rambak Original</span>
+    <span class="dot">✦</span>
+    <span>Rambak Pedas</span>
+    <span class="dot">✦</span>
+    <span>Rambak Balado</span>
+    <span class="dot">✦</span>
+    <span>Tanpa Pengawet</span>
+    <span class="dot">✦</span>
+    <span>Halal Certified</span>
+    <span class="dot">✦</span>
+    <span>Pengiriman ke Seluruh Indonesia</span>
+    <span class="dot">✦</span>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<section id="produk">
+  <div class="section-header">
+    <div>
+      <div class="section-label">Pilihan Kami</div>
+      <h2>Varian Produk</h2>
+    </div>
+    <a href="#pesan" class="see-all">Pesan Semua →</a>
+  </div>
+
+  <div class="products-grid">
+    <div class="product-card" onclick="addToCart('Rambak Original')">
+      <span class="product-badge">Terlaris</span>
+      <span class="product-icon">🥩</span>
+      <div class="product-name">Rambak Original</div>
+      <div class="product-desc">Cita rasa klasik, renyah ringan dengan gurih alami kulit sapi. Cocok untuk camilan sehari-hari bersama keluarga.</div>
+      <div class="product-footer">
+        <div>
+          <div class="product-price">Rp 35.000</div>
+          <div class="product-weight">100 gram</div>
+        </div>
+        <button class="add-btn">+</button>
+      </div>
+    </div>
+
+    <div class="product-card" onclick="addToCart('Rambak Pedas')">
+      <span class="product-badge hot">Baru</span>
+      <span class="product-icon">🌶️</span>
+      <div class="product-name">Rambak Pedas</div>
+      <div class="product-desc">Dibalur bumbu cabai pilihan yang meresap sempurna. Pedas menggelitik yang bikin nagih dan susah berhenti.</div>
+      <div class="product-footer">
+        <div>
+          <div class="product-price">Rp 38.000</div>
+          <div class="product-weight">100 gram</div>
+        </div>
+        <button class="add-btn">+</button>
+      </div>
+    </div>
+
+    <div class="product-card" onclick="addToCart('Rambak Balado')">
+      <span class="product-badge">Favorit</span>
+      <span class="product-icon">🔥</span>
+      <div class="product-name">Rambak Balado</div>
+      <div class="product-desc">Bumbu balado Padang asli dengan perpaduan cabai, bawang, dan rempah pilihan yang kaya rasa.</div>
+      <div class="product-footer">
+        <div>
+          <div class="product-price">Rp 40.000</div>
+          <div class="product-weight">100 gram</div>
+        </div>
+        <button class="add-btn">+</button>
+      </div>
+    </div>
+
+    <div class="product-card" onclick="addToCart('Rambak Bawang')">
+      <span class="product-badge">Premium</span>
+      <span class="product-icon">🧄</span>
+      <div class="product-name">Rambak Bawang</div>
+      <div class="product-desc">Aroma bawang goreng yang harum menggoda. Renyah berlapis dengan gurih bawang putih dan bawang merah pilihan.</div>
+      <div class="product-footer">
+        <div>
+          <div class="product-price">Rp 38.000</div>
+          <div class="product-weight">100 gram</div>
+        </div>
+        <button class="add-btn">+</button>
+      </div>
+    </div>
+
+    <div class="product-card" onclick="addToCart('Paket Hemat 3in1')">
+      <span class="product-badge hot">Hemat</span>
+      <span class="product-icon">📦</span>
+      <div class="product-name">Paket Hemat 3-in-1</div>
+      <div class="product-desc">Kombinasi Original, Pedas, dan Balado dalam satu paket eksklusif. Pilihan sempurna untuk kado atau hampers.</div>
+      <div class="product-footer">
+        <div>
+          <div class="product-price">Rp 99.000</div>
+          <div class="product-weight">3 × 100 gram</div>
+        </div>
+        <button class="add-btn">+</button>
+      </div>
+    </div>
+
+    <div class="product-card" onclick="addToCart('Rambak Jumbo')">
+      <span class="product-badge">Besar</span>
+      <span class="product-icon">🎁</span>
+      <div class="product-name">Rambak Jumbo</div>
+      <div class="product-desc">Kemasan besar 250 gram untuk acara spesial, arisan, hajatan, atau stok camilan satu bulan penuh.</div>
+      <div class="product-footer">
+        <div>
+          <div class="product-price">Rp 80.000</div>
+          <div class="product-weight">250 gram</div>
+        </div>
+        <button class="add-btn">+</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="tentang" style="border-top:0.5px solid var(--border);">
+  <div class="about-section">
+    <div class="about-left">
+      <div class="about-visual">
+        <div class="about-visual-icon">🏺</div>
+        <div class="about-visual-text">Proses tradisional yang diwariskan sejak generasi pertama</div>
+      </div>
+      <div class="about-badge">
+        <div class="about-badge-num">15+</div>
+        <div class="about-badge-text">Tahun<br>Berdiri</div>
+      </div>
+    </div>
+    <div class="about-right">
+      <div class="section-label">Tentang Kami</div>
+      <h2 style="margin-bottom:1.5rem;">Warisan Rasa<br>Sejak 2009</h2>
+      <p>
+        Rambak Sejahtera lahir dari kecintaan terhadap kuliner tradisional Jawa. Menggunakan kulit sapi pilihan dari peternak lokal, kami memastikan setiap lembar rambak diproses dengan penuh ketelitian dan kebersihan.
+      </p>
+      <p>
+        Proses pengeringan alami selama dua hari di bawah sinar matahari, tanpa bahan pengawet atau pewarna buatan. Hasilnya: rambak yang renyah, gurih, dan otentik — persis seperti yang Anda nikmati di rumah nenek.
+      </p>
+      <ul class="feature-list">
+        <li>Kulit sapi segar dari pemasok terpercaya</li>
+        <li>Proses tradisional tanpa bahan pengawet</li>
+        <li>Bersertifikat Halal MUI</li>
+        <li>Dikemas higienis & tahan lama</li>
+        <li>Pengiriman ke seluruh Indonesia</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="ulasan" class="testi-section">
+  <div class="section-header">
+    <div>
+      <div class="section-label">Ulasan Pelanggan</div>
+      <h2>Kata Mereka</h2>
+    </div>
+  </div>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <div class="testi-text">"Rambaknya beda dari yang lain! Renyahnya tahan lama, gurihnya natural, dan tidak eneg meski makan banyak. Sudah langganan bulanan."</div>
+      <div class="testi-name">Ibu Ratna — Surabaya</div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <div class="testi-text">"Pesan buat hampers lebaran, respons cepat dan packagingnya rapi banget. Keluarga di kampung senang sekali. Pasti repeat order tahun depan!"</div>
+      <div class="testi-name">Mas Diki — Jakarta</div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <div class="testi-text">"Yang pedas juara! Level pedasnya pas banget, tidak membakar tapi tetap berasa nendang. Cocok banget buat yang suka pedas tapi tidak berlebihan."</div>
+      <div class="testi-name">Mbak Sinta — Yogyakarta</div>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER CTA -->
+<div class="order-cta" id="pesan">
+  <span class="section-label">Siap Memesan?</span>
+  <h2>Pesan Sekarang, Dikirim Hari Ini</h2>
+  <p>Hubungi kami langsung via WhatsApp atau marketplace favorit Anda. Gratis ongkos kirim untuk pembelian di atas Rp 150.000.</p>
+  <div class="order-buttons">
+    <a href="https://wa.me/6281234567890?text=Halo%20Pak%20Budi,%20saya%20mau%20pesan%20rambak" class="btn-primary" target="_blank">
+      WhatsApp Kami
+    </a>
+    <a href="#produk" class="btn-outline">Lihat Produk Lagi</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Rambak Sejahtera</div>
+  <div class="footer-copy">© 2024 Rambak Sejahtera. Semua hak dilindungi.</div>
+  <div class="footer-links">
+    <a href="#">Instagram</a>
+    <a href="#">Tokopedia</a>
+    <a href="#">Shopee</a>
+    <a href="#">WhatsApp</a>
+  </div>
+</footer>
+
+<!-- MOBILE MENU OVERLAY -->
+<div class="mobile-overlay" id="mobileOverlay" onclick="closeMobileMenu()"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#produk" onclick="closeMobileMenu()">Produk</a></li>
+    <li><a href="#tentang" onclick="closeMobileMenu()">Tentang</a></li>
+    <li><a href="#ulasan" onclick="closeMobileMenu()">Ulasan</a></li>
+    <li><a href="#pesan" onclick="closeMobileMenu()">Pesan</a></li>
+  </ul>
+  <a href="https://wa.me/6281234567890?text=Halo%20Pak%20Budi,%20saya%20mau%20pesan%20rambak" class="btn-primary" style="display:block;text-align:center;margin-top:2rem;" target="_blank">WhatsApp Kami</a>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="main.js"></script>
+</body>
+</html>
